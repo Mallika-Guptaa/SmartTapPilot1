@@ -1,0 +1,6 @@
+-r requirements-prod.txt
+
+pytest==8.3.5
+streamlit==1.41.1
+requests==2.32.3
+

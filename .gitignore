@@ -1,0 +1,59 @@
+# Local datasets and archives
+data/*
+!data/README.md
+!data/archive/
+data/archive/*
+!data/archive/README.md
+report/
+AgWater-RAG-LLM/
+artifacts/
+
+# Runtime outputs and local evaluations
+outputs/
+evaluation_results/
+results/
+tests/evaluation_results/
+
+# Environment variables
+.env
+
+# Python and caches
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv-local/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+web/vite.config.js
+web/vite.config.d.ts
+web/tailwind.config.js
+web/tailwind.config.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Test coverage
+.coverage
+htmlcov/
